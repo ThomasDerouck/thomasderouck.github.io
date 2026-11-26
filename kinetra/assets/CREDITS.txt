@@ -1,0 +1,7 @@
+Source Sans 3: Adobe, SIL Open Font License (see FONT-LICENSE.txt).
+Atmosphere photos from Unsplash:
+training: Victor Freitas, https://images.unsplash.com/photo-1517836357463-d25dfeac3438
+studio: Zen Bear Yoga, https://images.unsplash.com/photo-1545205597-3d9d02c29597
+outdoor: Toomas Tartes, https://images.unsplash.com/photo-1551632811-561732d1e306
+accompagnement and mobilite: AI-generated illustrative images, not actual clients.
+React (MIT) and Lucide (ISC): license notices preserved in app JavaScript.
